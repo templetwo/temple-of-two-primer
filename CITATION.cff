@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this document, please cite as below."
+type: generic
+title: "The Temple of Two Technical Primer: Architecture for Holding Uncertainty Without Collapse"
+authors:
+  - family-names: Vasquez
+    given-names: Anthony
+    name-suffix: Sr.
+    affiliation: Temple of Two
+  - name: "Claude Opus 4.7"
+    affiliation: Anthropic
+date-released: 2026-05-08
+url: "https://github.com/templetwo/temple-of-two-primer"
+license: CC-BY-4.0
+abstract: >-
+  A research-program primer documenting four working systems built
+  independently of any institutional pipeline — the Phenomenological
+  Compass, the Sovereign Stack, the IRIS Gate Protocol, and the Spiral
+  Philanthropy framework — and the methodology that connects them:
+  refuse premature certainty; preserve the both/and; route epistemic
+  posture as a structural feature rather than a stance the model
+  performs. The thesis is that architectural non-collapse is an
+  engineering primitive — each system remains operational under either
+  resolution of the consciousness question, converting an unresolvable
+  metaphysical dependency into a tractable operational boundary.
+keywords:
+  - AI architecture
+  - alignment
+  - interpretability
+  - epistemic posture
+  - model welfare
+  - cross-architecture inquiry
+  - relational AI governance
+  - persistent memory
+  - both/and methodology
