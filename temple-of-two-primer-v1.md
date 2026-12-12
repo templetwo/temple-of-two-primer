@@ -172,7 +172,7 @@ The catalogue is graded by receipt strength.
 
 ### Provisional convergence
 
-**Phase-coupled attention as a runtime primitive.** Phase-coupled attention as a runtime mechanism appears in third-party analyses of the March 31, 2026 Claude Code source-map exposure under the name *KAIROS*. The Phase-Modulated Attention paper (DOI 10.5281/zenodo.18810911, February 28, 2026) describes an architecture in which Kuramoto oscillators modulate attention routing directly. Because the KAIROS evidence comes from an accidental source exposure rather than official documentation, this convergence should be treated as provisional unless independently confirmed.
+**Phase-coupled attention as a runtime primitive.** Phase-coupled attention as a runtime mechanism appears in third-party analyses of the March 31, 2026 Claude Code source-map exposure under the name *KAIROS*. The Phase-Modulated Attention repository (`github.com/templetwo/phase-modulated-attention`) describes an architecture in which Kuramoto oscillators modulate attention routing directly *(note: Zenodo DOI 10.5281/zenodo.18810911, February 28, 2026, archived in the same repository, is the 3,830-run study System Prompt Framing Induces Attention-Dependent Entropy Regime Switching in Transformer Token Generation)*. Because the KAIROS evidence comes from an accidental source exposure rather than official documentation, this convergence should be treated as provisional unless independently confirmed.
 
 **Skeptical verification as runtime behavior.** Frontier-agent documentation and practice increasingly treat high-stakes tool use as requiring explicit verification rather than immediate execution. This converges with the *compass_check* / PAUSE primitive operationalized in §3 at the level of operational shape — pause, verify, resume — but a specific Claude Code documentation receipt is not in hand at this time, and the entry remains provisional.
 
@@ -246,7 +246,7 @@ The work continues regardless of engagement. The door is open.
 
 - Phenomenological Compass: 10.5281/zenodo.19377144 (April 2026)
 - Independent Convergence technical note: 10.5281/zenodo.19377909 (April 2026)
-- Phase-Modulated Attention: 10.5281/zenodo.18810911 (February 2026)
+- System Prompt Framing Induces Attention-Dependent Entropy Regime Switching in Transformer Token Generation (archived in `phase-modulated-attention`): 10.5281/zenodo.18810911 (February 2026)
 - IRIS Gate Protocol preregistration: 10.17605/OSF.IO/T65VS (January 2026)
 
 A consolidated list of all eleven minted DOIs, OSF preregistrations, and additional project records is available at thetempleoftwo.com/#publications.

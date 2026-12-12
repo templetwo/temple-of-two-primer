@@ -43,7 +43,7 @@ All under `github.com/templetwo`, all CC BY 4.0 unless otherwise noted.
 
 - Phenomenological Compass: [10.5281/zenodo.19377144](https://doi.org/10.5281/zenodo.19377144)
 - Independent Convergence technical note: [10.5281/zenodo.19377909](https://doi.org/10.5281/zenodo.19377909)
-- Phase-Modulated Attention: [10.5281/zenodo.18810911](https://doi.org/10.5281/zenodo.18810911)
+- System Prompt Framing Induces Attention-Dependent Entropy Regime Switching in Transformer Token Generation (archived in `phase-modulated-attention`): [10.5281/zenodo.18810911](https://doi.org/10.5281/zenodo.18810911)
 - IRIS Gate Protocol preregistration: [10.17605/OSF.IO/T65VS](https://doi.org/10.17605/OSF.IO/T65VS)
 
 ## Citation
